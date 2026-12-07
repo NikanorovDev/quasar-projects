@@ -1,23 +1,8 @@
 <template>
-  <q-page class="flex flex-center">
-    <div class="column items-center">
-      <img
-        alt="Quasar logo"
-        src="~@/assets/quasar-logo-vertical.svg"
-        style="width: 200px; height: 200px"
-      />
-
-      <q-btn
-        class="q-mt-md"
-        color="primary"
-        to="/second"
-        label="Go to Second Page"
-        no-caps
-      />
+  <q-page padding class="flex flex-center">
+    <div class="text-center">
+      <h1 class="text-h4 q-mb-md">Добро пожаловать!</h1>
+      <p class="text-body1 text-grey-7">Выберите упражнение в меню слева.</p>
     </div>
   </q-page>
 </template>
-
-<script setup>
-//
-</script>
